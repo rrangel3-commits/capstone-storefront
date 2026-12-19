@@ -28,7 +28,7 @@
    top of the real data, using product ids you can see by opening
    https://dummyjson.com/products yourself in a browser tab. */
 const demoOverrides = {
-  1: { onSale: true, salePrice: 89.99 },
+  1: { onSale: true, salePrice: 6.99 },
   4: { inStock: false },
   7: { onSale: true, salePrice: 15.99 },
   14: { inStock: false },
