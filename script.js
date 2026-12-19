@@ -71,9 +71,22 @@ const cart = {
    * See the README's "Add & Remove Patterns" section for a worked example
    * of this exact find-or-push pattern, applied to a different scenario.
    */
-  addItem(product) {
-    // TODO: your code here
-  },
+ addItem(product) {
+  const item = this.items.find(i => i.id === product.id);
+
+  if (item) {
+    item.quantity++;
+  } else {
+    this.items.push({
+      id: product.id,
+      name: product.name,
+      price: effectivePrice(product),
+      quantity: 1
+    });
+  }
+
+  this.render();
+},
 
   /**
    * TODO 2: Decrease a cart item's quantity by 1.
